@@ -1,0 +1,7 @@
+chainlit>=2.12,<3
+chromadb>=1.5,<2
+langchain-chroma>=1.1,<2
+langchain-core>=1.7,<2
+langchain-ollama>=1.1,<2
+langchain-text-splitters>=1.1,<2
+pymupdf>=1.27,<2
