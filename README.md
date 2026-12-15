@@ -60,7 +60,7 @@ ollama pull nomic-embed-text
 ### 2. Installation
 Clone the repository and install the dependencies:
 ```bash
-git clone https://github.com/yassinshebl/rag_project.git
+git clone https://github.com/yassinshebl/local-rag-pdf-assistant.git
 cd rag_project
 
 python -m venv .venv
